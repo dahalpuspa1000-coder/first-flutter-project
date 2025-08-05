@@ -1,0 +1,10 @@
+String appName="test";
+String emailstr="email";
+String passwordstr="Password";
+String firstNameStr="First name";
+String lastnamestr="Last name";
+String signupstr="Sign up";
+String requireinfostr="Required information to account creations";
+String registrationstr="Registration number";
+String continuestr="Continue";
+String validatorNamestr="Please enter your name";
